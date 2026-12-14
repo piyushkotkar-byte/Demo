@@ -1,4 +1,4 @@
 # Demo
 This is my first repository.
 <br>
-Author - Piyush Kotkar.
+Author - Piyush Kotkar (Demo).
